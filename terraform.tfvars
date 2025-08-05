@@ -1,0 +1,11 @@
+tenancy_ocid     = "ocid1.tenancy.oc1..aaaaaaaaog2xte7j272ldptcckngm6zzo7b7n467xah2gthtfu77sstqf4wa"
+user_ocid        = "ocid1.user.oc1..aaaaaaaauyhqn4fbpta3xn2x7mqe5gmpzgdbctqxiddyqwplsgs2ie7t354q" # svc-deploy
+fingerprint      = "64:3c:fc:37:98:98:c1:02:77:8c:02:7a:0b:b3:0c:66"
+private_key_path = "~/.oci/oci_api_key.pem"
+region           = "uk-london-1"
+ad               = "kjLK:UK-LONDON-1-AD-1"
+compartment_ocid = "ocid1.compartment.oc1..aaaaaaaayb2a6pefrhikvpsyj5quht3gdtjmm4e4kyrkqwvrkmg47554ruhq"
+subnet_id        = "ocid1.subnet.oc1.uk-london-1.aaaaaaaam4zjydq4so3ccgoi6uchm4kl4xudvgfp73auifcsntdawidi6yla"
+sddc_id          = "ocid1.vmwarecluster.oc1.uk-london-1.aaaaaaaawld5fwilvchmsrdvpjitmlil64msuyfvmbwbxeizsrstggy3kdxq"
+number_of_hosts  = 1
+shape            = BM.Standard3.64
